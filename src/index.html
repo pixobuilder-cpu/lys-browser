@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lys</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        appearance: none;
+        -webkit-appearance: none;
+      }
+      html, body {
+        width: 100%;
+        height: 52px;
+        overflow: hidden;
+        font-family: system-ui, -apple-system, sans-serif;
+        background-color: #0b1120;
+        color: #f8fafc;
+      }
+      .toolbar {
+        width: 100%;
+        height: 52px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        gap: 8px;
+        background-color: #0b1120;
+        border-bottom: 1px solid #1e293b;
+        user-select: none;
+      }
+      .brand {
+        font-weight: 800;
+        font-size: 15px;
+        color: #38bdf8;
+        white-space: nowrap;
+        flex-shrink: 0;
+        margin-right: 4px;
+      }
+      .nav-btn {
+        background-color: #1e293b;
+        border: 1px solid #334155;
+        color: #f1f5f9;
+        width: 32px;
+        height: 32px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .nav-btn:hover {
+        background-color: #334155;
+        border-color: #38bdf8;
+      }
+      #url-form {
+        flex: 1;
+        min-width: 100px;
+        display: flex;
+      }
+      #url-input {
+        width: 100%;
+        height: 34px;
+        background-color: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 0 14px;
+        color: #ffffff;
+        font-size: 13px;
+        outline: none;
+      }
+      #url-input:focus {
+        border-color: #38bdf8;
+        background-color: #0f172a;
+      }
+      .badge {
+        font-size: 11px;
+        background-color: #0284c7;
+        color: #ffffff;
+        padding: 5px 10px;
+        border-radius: 6px;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <div class="brand">⚜️ LYS</div>
+      <button type="button" class="nav-btn" id="btn-back" title="Précédent">←</button>
+      <button type="button" class="nav-btn" id="btn-forward" title="Suivant">→</button>
+      <button type="button" class="nav-btn" id="btn-reload" title="Actualiser">↻</button>
+      <button type="button" class="nav-btn" id="btn-home" title="Accueil">⌂</button>
+      <form id="url-form">
+        <input
+          id="url-input"
+          type="text"
+          placeholder="Rechercher ou entrer une adresse souveraine..."
+          value="https://cira.ca"
+          autocomplete="off"
+        />
+      </form>
+      <div class="badge">CA • Privé</div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

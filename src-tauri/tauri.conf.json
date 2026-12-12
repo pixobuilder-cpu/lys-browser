@@ -1,0 +1,22 @@
+{
+  "$schema": "https://tauri.app",
+  "productName": "Lys",
+  "version": "0.1.0",
+  "identifier": "ca.lysbrowser.app",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Lys — Navigateur Souverain",
+        "width": 1280,
+        "height": 800
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}
